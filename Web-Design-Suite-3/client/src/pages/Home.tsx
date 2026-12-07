@@ -177,7 +177,7 @@ const stack = [
 
 const built = [
   { kicker: "GTM AI stack", name: "LaiGo", text: "How I deploy AI as an AE across territory development, prospecting, qualification and deal management. Years in the field set the plays; AI multiplies them. The judgment and the relationships stay mine.", cta: "See it live →", href: "https://laigo-gtm.netlify.app/" },
-  { kicker: "Product", name: "myBivy", text: "A deal room built by a seller for sellers, designed and shipped with Claude as a self-service platform.", cta: "Visit site →", href: "https://builders.mybivy.com/" },
+  { kicker: "Product", name: "Virtual Close Plan (VCP)", text: "A deal room built by a seller for sellers, designed and shipped with Claude as a self-service platform.", cta: "Try the demo →", href: "https://dealroom-showcase.netlify.app/?demo=team" },
   { kicker: "Consumer brand", name: "LiVD", text: "A luxury adventure travel brand: identity, site and positioning. A different muscle from B2B.", cta: "livdirl.com →", href: "https://livdirl.com" },
 ];
 
