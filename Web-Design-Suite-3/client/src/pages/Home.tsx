@@ -200,8 +200,8 @@ export default function Home() {
         {/* Hero */}
         <section id="top" className="scroll-mt-28 md:scroll-mt-16 max-w-[1200px] mx-auto px-5 md:px-8 pt-16 md:pt-28 pb-16 md:pb-24 grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-12 lg:gap-14 items-center">
           <div className="flex flex-col gap-7 md:gap-8">
-          <span className={`${mono} text-[12.5px] md:text-[13px] tracking-[0.08em] text-[#5d5d57]`}>ENTERPRISE SALES EXECUTIVE · SAN DIEGO</span>
-          <h1 className="m-0 text-[46px] sm:text-[60px] lg:text-[72px] leading-[0.98] tracking-[-0.035em] font-bold">I sell to the Fortune&nbsp;500. My agents work the territory.</h1>
+          <span className={`${mono} text-[12.5px] md:text-[13px] tracking-[0.08em] text-[#5d5d57]`}>ENTERPRISE SALES EXECUTIVE</span>
+          <h1 className="m-0 text-[46px] sm:text-[60px] lg:text-[72px] leading-[0.98] tracking-[-0.035em] font-bold">I sell to the Fortune&nbsp;500. My agents multiply the territory.</h1>
           <p className="m-0 text-[18px] md:text-[21px] leading-[1.5] text-[#3c3c38] max-w-[720px]">
             10+ years closing enterprise SaaS with C-suite buyers at Walmart, Microsoft, Kroger and Cisco. Today I run my territory with AI agents aiding the research, ICP mapping and prospect outreach follow-up, so my time goes to buyers.
           </p>
