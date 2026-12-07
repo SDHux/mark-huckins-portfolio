@@ -47,7 +47,8 @@ function TerritoryLog() {
     return () => window.clearInterval(timer);
   }, []);
   return (
-    <figure className="m-0 flex flex-col gap-3">
+    <figure className="m-0 flex flex-col gap-4">
+      <figcaption className="text-[21px] md:text-[24px] leading-[1.3] tracking-[-0.015em] font-semibold text-[#121212] max-w-[520px]">An example overnight run. The agents do the prep; every call that matters is still mine.</figcaption>
       <div
         role="img"
         aria-label="Example of an overnight run: agents refresh accounts, flag a new executive, score accounts against the ICP, update the buying group, prepare an exec brief, draft follow-ups and update the CRM, then Mark reviews, approves and gets on the phone."
@@ -70,7 +71,6 @@ function TerritoryLog() {
           </div>
         )}
       </div>
-      <figcaption className="text-[12.5px] text-[#5d5d57]">An example overnight run. The agents do the prep; every call that matters is still mine.</figcaption>
     </figure>
   );
 }
